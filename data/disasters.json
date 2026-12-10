@@ -1,0 +1,118 @@
+{
+  "supply_hubs": [
+    {
+      "id": "HUB-CHE",
+      "name": "Chennai Regional Relief Hub",
+      "lat": 13.0827,
+      "lng": 80.2707,
+      "status": "Operational",
+      "capacity_pct": 82
+    },
+    {
+      "id": "HUB-GUW",
+      "name": "Guwahati Forward Depot",
+      "lat": 26.1445,
+      "lng": 91.7362,
+      "status": "Operational",
+      "capacity_pct": 74
+    },
+    {
+      "id": "HUB-DDN",
+      "name": "Dehradun Mountain Staging Base",
+      "lat": 30.3165,
+      "lng": 78.0322,
+      "status": "Operational",
+      "capacity_pct": 68
+    },
+    {
+      "id": "HUB-BBI",
+      "name": "Bhubaneswar Coastal Logistics Hub",
+      "lat": 20.2961,
+      "lng": 85.8245,
+      "status": "Operational",
+      "capacity_pct": 79
+    }
+  ],
+  "scenarios": [
+    {
+      "id": "SCN-01",
+      "title": "Brahmaputra Monsoon Flash Flood",
+      "disaster_type": "Flood",
+      "location_name": "Kaziranga & Jorhat River Basin, Assam",
+      "lat": 26.6528,
+      "lng": 93.3619,
+      "hub_id": "HUB-GUW",
+      "reported_severity": "Critical",
+      "affected_population": 14500,
+      "active_emergencies": 3,
+      "situation_report": "Rapid river swell has submerged low-lying villages and cut off NH-715 near Bokakhat. 420 families stranded on elevated embankments requiring clean water, food packs, and waterborne-illness medicine.",
+      "default_supplies": {
+        "food": 350,
+        "water": 600,
+        "medicine": 120,
+        "emergency_kits": 180
+      },
+      "is_sample_scenario": true
+    },
+    {
+      "id": "SCN-02",
+      "title": "Cyclone Vardha Coastal Storm Surge",
+      "disaster_type": "Cyclone",
+      "location_name": "Nagapattinam Coastal Belt, Tamil Nadu",
+      "lat": 10.7672,
+      "lng": 79.8449,
+      "hub_id": "HUB-CHE",
+      "reported_severity": "High",
+      "affected_population": 9200,
+      "active_emergencies": 2,
+      "situation_report": "115 km/h gusting winds damaged power lines and coastal shelters. Saltwater intrusion contaminated local wells; emergency shelter tarps, clean drinking water, and trauma kits requested.",
+      "default_supplies": {
+        "food": 280,
+        "water": 500,
+        "medicine": 95,
+        "emergency_kits": 220
+      },
+      "is_sample_scenario": true
+    },
+    {
+      "id": "SCN-03",
+      "title": "Garhwal Seismic Tremor (M5.9)",
+      "disaster_type": "Earthquake",
+      "location_name": "Chamoli & Joshimath Sector, Uttarakhand",
+      "lat": 30.5506,
+      "lng": 79.5660,
+      "hub_id": "HUB-DDN",
+      "reported_severity": "Critical",
+      "affected_population": 6800,
+      "active_emergencies": 2,
+      "situation_report": "Shallow 5.9 magnitude tremor triggered rockfalls along mountain passes. Clinic walls cracked; urgent demand for orthopedic trauma kits, thermal emergency blankets, and ready-to-eat rations.",
+      "default_supplies": {
+        "food": 200,
+        "water": 300,
+        "medicine": 160,
+        "emergency_kits": 240
+      },
+      "is_sample_scenario": true
+    },
+    {
+      "id": "SCN-04",
+      "title": "Puri Tidal Flooding & Power Outage",
+      "disaster_type": "Cyclone",
+      "location_name": "Puri & Konark Delta, Odisha",
+      "lat": 19.8135,
+      "lng": 85.8312,
+      "hub_id": "HUB-BBI",
+      "reported_severity": "Moderate",
+      "affected_population": 4100,
+      "active_emergencies": 1,
+      "situation_report": "Moderate coastal flooding in fisherfolk settlements. Community shelters operational with backup generators; preventive ORS, water purification tablets, and dry rations needed.",
+      "default_supplies": {
+        "food": 150,
+        "water": 250,
+        "medicine": 60,
+        "emergency_kits": 90
+      },
+      "is_sample_scenario": true
+    }
+  ]
+}

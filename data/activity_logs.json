@@ -1,0 +1,23 @@
+[
+  {
+    "id": "LOG-01",
+    "timestamp": "2026-12-10T04:10:00Z",
+    "actor": "Logistics Coordinator Agent",
+    "severity": "info",
+    "message": "Dispatched DEL-5001 to Kaziranga & Jorhat River Basin via South Foothill Bypass (SIMULATED - NOT CONFIRMED SAFE)."
+  },
+  {
+    "id": "LOG-02",
+    "timestamp": "2026-12-10T03:55:00Z",
+    "actor": "Delivery Tracking",
+    "severity": "success",
+    "message": "Convoy DEL-5002 completed delivery to Puri & Konark Delta shelter #2."
+  },
+  {
+    "id": "LOG-03",
+    "timestamp": "2026-12-10T03:42:00Z",
+    "actor": "Emergency Priority Agent",
+    "severity": "warning",
+    "message": "Flagged REQ-1002 (Chamoli Earthquake) as HIGH priority due to medical trauma kit urgency."
+  }
+]

@@ -1,0 +1,42 @@
+[
+  {
+    "id": "INV-FOOD",
+    "category": "food",
+    "name": "Ready-to-Eat Family Ration Packs",
+    "unit": "packs",
+    "quantity": 1850,
+    "min_threshold": 500,
+    "hub": "All Regional Hubs",
+    "last_updated": "2026-12-10T04:00:00Z"
+  },
+  {
+    "id": "INV-WATER",
+    "category": "water",
+    "name": "Purified Drinking Water (10L Jerrycans)",
+    "unit": "cans",
+    "quantity": 2400,
+    "min_threshold": 800,
+    "hub": "All Regional Hubs",
+    "last_updated": "2026-12-10T04:00:00Z"
+  },
+  {
+    "id": "INV-MED",
+    "category": "medicine",
+    "name": "Emergency Trauma & Waterborne Medical Kits",
+    "unit": "kits",
+    "quantity": 420,
+    "min_threshold": 200,
+    "hub": "All Regional Hubs",
+    "last_updated": "2026-12-10T04:00:00Z"
+  },
+  {
+    "id": "INV-KIT",
+    "category": "emergency_kits",
+    "name": "Shelter, Solar Lantern & Thermal Blankets",
+    "unit": "kits",
+    "quantity": 910,
+    "min_threshold": 300,
+    "hub": "All Regional Hubs",
+    "last_updated": "2026-12-10T04:00:00Z"
+  }
+]

@@ -1,0 +1,152 @@
+[
+  {
+    "id": "RTE-ASSAM-1",
+    "scenario_id": "SCN-01",
+    "hub_id": "HUB-GUW",
+    "destination_name": "Kaziranga & Jorhat River Basin, Assam",
+    "name": "NH-715 Direct River Corridor",
+    "status": "blocked",
+    "safety_status": "BLOCKED",
+    "is_simulated": false,
+    "distance_km": 215,
+    "eta_minutes": 260,
+    "hazard_note": "Bridge abutment submerged near Bokakhat; road impassable for relief trucks.",
+    "waypoints": [
+      [26.1445, 91.7362],
+      [26.3510, 92.4200],
+      [26.6450, 93.1200],
+      [26.6528, 93.3619]
+    ]
+  },
+  {
+    "id": "RTE-ASSAM-2",
+    "scenario_id": "SCN-01",
+    "hub_id": "HUB-GUW",
+    "destination_name": "Kaziranga & Jorhat River Basin, Assam",
+    "name": "South Foothill Bypass via Golaghat",
+    "status": "unverified",
+    "safety_status": "SIMULATED - NOT CONFIRMED SAFE",
+    "is_simulated": true,
+    "distance_km": 278,
+    "eta_minutes": 345,
+    "hazard_note": "Simulated upland detour bypassing flood plain; field reconnaissance not yet confirmed.",
+    "waypoints": [
+      [26.1445, 91.7362],
+      [26.0100, 92.6500],
+      [26.4200, 93.4500],
+      [26.6528, 93.3619]
+    ]
+  },
+  {
+    "id": "RTE-TN-1",
+    "scenario_id": "SCN-02",
+    "hub_id": "HUB-CHE",
+    "destination_name": "Nagapattinam Coastal Belt, Tamil Nadu",
+    "name": "East Coast Road (ECR) Direct",
+    "status": "blocked",
+    "safety_status": "BLOCKED",
+    "is_simulated": false,
+    "distance_km": 305,
+    "eta_minutes": 330,
+    "hazard_note": "Downed 33kV power lines and tidal debris blocking coastal highway south of Cuddalore.",
+    "waypoints": [
+      [13.0827, 80.2707],
+      [11.9416, 79.8083],
+      [11.3500, 79.8200],
+      [10.7672, 79.8449]
+    ]
+  },
+  {
+    "id": "RTE-TN-2",
+    "scenario_id": "SCN-02",
+    "hub_id": "HUB-CHE",
+    "destination_name": "Nagapattinam Coastal Belt, Tamil Nadu",
+    "name": "NH-32 & Tiruchirappalli Inland Corridor",
+    "status": "open",
+    "safety_status": "CONFIRMED_OPEN",
+    "is_simulated": false,
+    "distance_km": 362,
+    "eta_minutes": 390,
+    "hazard_note": "Cleared by highway patrol; heavy gust caution for high-profile trucks.",
+    "waypoints": [
+      [13.0827, 80.2707],
+      [12.2253, 79.0747],
+      [10.7905, 79.1378],
+      [10.7672, 79.8449]
+    ]
+  },
+  {
+    "id": "RTE-UK-1",
+    "scenario_id": "SCN-03",
+    "hub_id": "HUB-DDN",
+    "destination_name": "Chamoli & Joshimath Sector, Uttarakhand",
+    "name": "NH-7 Rishikesh-Joshimath Gorge Road",
+    "status": "blocked",
+    "safety_status": "BLOCKED",
+    "is_simulated": false,
+    "distance_km": 255,
+    "eta_minutes": 420,
+    "hazard_note": "Major seismic landslide blocking carriageway at Lambagad slide zone.",
+    "waypoints": [
+      [30.3165, 78.0322],
+      [30.1450, 78.6000],
+      [30.4000, 79.3200],
+      [30.5506, 79.5660]
+    ]
+  },
+  {
+    "id": "RTE-UK-2",
+    "scenario_id": "SCN-03",
+    "hub_id": "HUB-DDN",
+    "destination_name": "Chamoli & Joshimath Sector, Uttarakhand",
+    "name": "Tehri Ridge Simulated Convoy & Heli-Drop Link",
+    "status": "unverified",
+    "safety_status": "SIMULATED - NOT CONFIRMED SAFE",
+    "is_simulated": true,
+    "distance_km": 312,
+    "eta_minutes": 510,
+    "hazard_note": "Simulated mountain ridge route; aftershock slope stability is unverified.",
+    "waypoints": [
+      [30.3165, 78.0322],
+      [30.3750, 78.4350],
+      [30.5100, 79.1000],
+      [30.5506, 79.5660]
+    ]
+  },
+  {
+    "id": "RTE-OD-1",
+    "scenario_id": "SCN-04",
+    "hub_id": "HUB-BBI",
+    "destination_name": "Puri & Konark Delta, Odisha",
+    "name": "NH-316 Bhubaneswar-Puri Express",
+    "status": "open",
+    "safety_status": "CONFIRMED_OPEN",
+    "is_simulated": false,
+    "distance_km": 64,
+    "eta_minutes": 85,
+    "hazard_note": "Waterlogging cleared; single-lane convoy escort active near Pipili.",
+    "waypoints": [
+      [20.2961, 85.8245],
+      [20.1100, 85.8300],
+      [19.8135, 85.8312]
+    ]
+  },
+  {
+    "id": "RTE-OD-2",
+    "scenario_id": "SCN-04",
+    "hub_id": "HUB-BBI",
+    "destination_name": "Puri & Konark Delta, Odisha",
+    "name": "Konark Marine Drive Feeder",
+    "status": "blocked",
+    "safety_status": "BLOCKED",
+    "is_simulated": false,
+    "distance_km": 82,
+    "eta_minutes": 140,
+    "hazard_note": "Tidal surge breach across coastal embankment.",
+    "waypoints": [
+      [20.2961, 85.8245],
+      [19.9900, 86.0800],
+      [19.8135, 85.8312]
+    ]
+  }
+]

@@ -1,0 +1,38 @@
+[
+  {
+    "id": "DEL-5001",
+    "request_id": "REQ-1001",
+    "destination": "Kaziranga & Jorhat River Basin, Assam",
+    "hub_id": "HUB-GUW",
+    "route_id": "RTE-ASSAM-2",
+    "route_name": "South Foothill Bypass via Golaghat",
+    "route_safety_label": "SIMULATED - NOT CONFIRMED SAFE",
+    "assigned_supplies": {
+      "food": 300,
+      "water": 500,
+      "medicine": 90,
+      "emergency_kits": 120
+    },
+    "status": "In Transit",
+    "eta_minutes": 345,
+    "updated_at": "2026-12-10T04:10:00Z"
+  },
+  {
+    "id": "DEL-5002",
+    "request_id": "REQ-1003",
+    "destination": "Puri & Konark Delta, Odisha",
+    "hub_id": "HUB-BBI",
+    "route_id": "RTE-OD-1",
+    "route_name": "NH-316 Bhubaneswar-Puri Express",
+    "route_safety_label": "CONFIRMED_OPEN",
+    "assigned_supplies": {
+      "food": 120,
+      "water": 200,
+      "medicine": 40,
+      "emergency_kits": 60
+    },
+    "status": "Delivered",
+    "eta_minutes": 0,
+    "updated_at": "2026-12-10T03:55:00Z"
+  }
+]

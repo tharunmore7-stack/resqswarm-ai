@@ -1,0 +1,62 @@
+[
+  {
+    "id": "REQ-1001",
+    "scenario_id": "SCN-01",
+    "disaster_type": "Flood",
+    "location_name": "Kaziranga & Jorhat River Basin, Assam",
+    "lat": 26.6528,
+    "lng": 93.3619,
+    "affected_people": 1680,
+    "priority": "HIGH",
+    "status": "Dispatched",
+    "notes": "Embankment shelter #4 running out of clean drinking water and ORS packets.",
+    "requested_supplies": {
+      "food": 300,
+      "water": 500,
+      "medicine": 90,
+      "emergency_kits": 120
+    },
+    "created_at": "2026-12-10T03:15:00Z",
+    "swarm_report": null
+  },
+  {
+    "id": "REQ-1002",
+    "scenario_id": "SCN-03",
+    "disaster_type": "Earthquake",
+    "location_name": "Chamoli & Joshimath Sector, Uttarakhand",
+    "lat": 30.5506,
+    "lng": 79.5660,
+    "affected_people": 940,
+    "priority": "HIGH",
+    "status": "In Review",
+    "notes": "District clinic reports structural cracks; trauma supplies and thermal blankets needed urgently.",
+    "requested_supplies": {
+      "food": 180,
+      "water": 250,
+      "medicine": 130,
+      "emergency_kits": 200
+    },
+    "created_at": "2026-12-10T03:42:00Z",
+    "swarm_report": null
+  },
+  {
+    "id": "REQ-1003",
+    "scenario_id": "SCN-04",
+    "disaster_type": "Cyclone",
+    "location_name": "Puri & Konark Delta, Odisha",
+    "lat": 19.8135,
+    "lng": 85.8312,
+    "affected_people": 450,
+    "priority": "MEDIUM",
+    "status": "Delivered",
+    "notes": "Preventive replenishment for coastal cyclone shelter #2.",
+    "requested_supplies": {
+      "food": 120,
+      "water": 200,
+      "medicine": 40,
+      "emergency_kits": 60
+    },
+    "created_at": "2026-12-10T02:10:00Z",
+    "swarm_report": null
+  }
+]
